@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pueblo Magico - Aventura Pixel</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<h1>✨ PUEBLO MÁGICO ✨</h1>
+<div id="info">
+  Mover: <b>WASD</b> o <b>Flechas</b> &nbsp;|&nbsp;
+  Hablar: <b>T</b> &nbsp;|&nbsp;
+  Responder: <b>1-4</b> o clic &nbsp;|&nbsp;
+  ¡Los habitantes te harán preguntas!
+</div>
+
+<div id="wrap">
+<canvas id="game" width="940" height="600"></canvas>
+
+<div id="hud">
+  <div class="stat">
+    <span class="stat-label">Zona:</span>
+    <span class="stat-value" id="zonaActual">Entrada</span>
+  </div>
+  <div class="stat">
+    <span class="stat-label">Charlaste con:</span>
+    <span class="stat-value" id="npcsVisitados">0/5</span>
+  </div>
+  <div class="stat">
+    <span class="stat-label">Aciertos:</span>
+    <span class="stat-value" id="aciertosHUD">0</span>
+  </div>
+  <div class="stat">
+    <span class="stat-label">Errores:</span>
+    <span class="stat-value" id="erroresHUD" style="color:#ff8a80;">0</span>
+  </div>
+</div>
+
+<div id="minimapa">
+  <canvas id="minimap" width="150" height="115"></canvas>
+</div>
+
+<div id="prompt">💬 Presiona T para hablar</div>
+
+<div id="dialogo">
+  <div id="dAvatar"></div>
+  <div id="dContenido">
+    <div class="nombre" id="dNombre"></div>
+    <div class="texto" id="dTexto"></div>
+    <div id="dOpciones"></div>
+    <div class="continuar" id="dContinuar">▶ Presiona T para continuar</div>
+  </div>
+</div>
+
+<div id="controles">
+  <div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Mover</div>
+  <div><kbd>T</kbd> Interactuar</div>
+</div>
+</div>
+
+<script src="assets/game.js"></script>
+</body>
+</html>
